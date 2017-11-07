@@ -1,3 +1,5 @@
 Welcome to the programming_for_teens wiki!
 
-(https://github.com/raquelsilva/programming_for_teens/blob/html/images/toolbar.jpg)
+Here I am putting important tips about Python and also about some terms used at the lesson. 
+
+Enjoy it!
