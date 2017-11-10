@@ -3,16 +3,6 @@ Input: an integer n > 1.
 Let A be an array of Boolean values, indexed by integers 2 to n, initially all set to true.  
  </br>  
 
-<code>for i = 2, 3, 4, ..., not exceeding √n: </code>    
-    <ul>
-      <li>if A[i] is true: </li>  
-        <ul>
-          <li>for j = i2, i2+i, i2+2i, i2+3i, ..., not exceeding n:</li>  
-            <ul>
-              <li>  A[j] := false. </li>  
-     </ul>
-     <ul>
-      <li>Output: all i such that A[i] is true. </li>  
-     </ul>
+![](https://github.com/raquelsilva/programming_for_teens/blob/html/images/erastosthenes_algorithm.jpg)
 
 This algorithm produces all primes not greater than n. 
