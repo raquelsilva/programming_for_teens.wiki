@@ -13,4 +13,4 @@
 </pre>
 
 
-This algorithm produces all primes not greater than n. 
+The algorithm described above is meant for calculating all primes not greater than <i>n</i>, based on the Sieve of Eratosthenes method.
