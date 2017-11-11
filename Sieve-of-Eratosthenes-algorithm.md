@@ -1,18 +1,13 @@
-Input: an integer n > 1.  
- </br>  
-Let A be an array of Boolean values, indexed by integers 2 to n, initially all set to true.  
- </br>  
 
 ![](https://github.com/raquelsilva/programming_for_teens/blob/master/images/erastosthenes_algorithm.jpg)
 
-<div class="highlight"><pre><span></span><span class="n">Sieve of Eratosthenes algorithm</span><span class="p">(</span><span class="n">source</span><span class="p">,</span>
-          <span class="n">Input: an integer n > 1.</span><span class="p">,</span>
-          <span class="n">Let A be an array of Boolean values, indexed by integers 2 to n,
- initially all set to true.</span><span class="o">=</span><span class="n">src_transform</span><span class="p">,</span>
-          <span class="n">src_crs</span><span class="o">=</span><span class="n">src_crs</span><span class="p">,</span>
-          <span class="n">dst_transform</span><span class="o">=</span><span class="n">dst_transform</span><span class="p">,</span>
-          <span class="n">dst_crs</span><span class="o">=</span><span class="n">dst_crs</span><span class="p">,</span>
-          <span class="n">resampling</span><span class="o">=</span><span class="n">Resampling</span><span class="o">.</span><span class="n">bilinear</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><span class="n">Input: an integer n > 1.</span> </br> 
+<span class="n">Let A be an array of Boolean values, indexed by integers 2 to n, initially all set to true.</span> </br> 
+<span class="n">for i = 2, 3, 4, ..., not exceeding √n:</span>
+      <span class="n">if A[i] is true:</span>
+          <span class="n">for j = i2, i2+i, i2+2i, i2+3i, ..., not exceeding n:</span>
+                 <span class="n">A[j] := false.</span>  </br> 
+<span class="n">Output: all i such that A[i] is true.</span>
 </pre></div>
 
 
